@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "server/vercel/api/create-checkout-session.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/create-checkout-session", "dest": "server/vercel/api/create-checkout-session.js" }
+  ]
+}

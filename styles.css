@@ -1,0 +1,70 @@
+/* Simple, modern shop styles */
+:root {
+  --bg: #0b0d10;
+  --card: #12161b;
+  --muted: #a3a9b6;
+  --text: #e9eef7;
+  --brand: #6ee7ff;
+  --brand-2: #8b5cf6;
+  --accent: #16e0bd;
+  --danger: #ff5c7a;
+}
+
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial; background:linear-gradient(180deg, #0b0d10 0%, #0d1117 100%); color: var(--text); }
+
+.container { width: min(1100px, 94%); margin: 0 auto; }
+
+/* Nav */
+.nav { display:flex; align-items:center; justify-content:space-between; padding: 20px 0; }
+.brand { text-decoration:none; color:var(--text); font-weight:800; letter-spacing:0.5px; font-size: 22px; }
+.nav-links a { color:var(--text); text-decoration:none; margin-left: 18px; opacity:0.9; }
+.nav-links a.active { color: var(--brand); }
+.cart-link { display:inline-flex; align-items:center; gap:8px; }
+.cart-link span { background: linear-gradient(90deg, var(--brand), var(--brand-2)); padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+
+/* Hero */
+.hero { padding: 36px 0 8px; }
+.hero.small { padding: 24px 0 8px; }
+.hero h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 6px; }
+.hero p { margin:0; color: var(--muted); }
+
+/* Grid */
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; padding: 18px 0 40px; }
+.card { background: linear-gradient(180deg, var(--card), #0f1318); border: 1px solid #1b222c; border-radius: 20px; overflow:hidden; box-shadow: 0 6px 30px rgba(0,0,0,0.3); display:flex; flex-direction:column; }
+.card img { width: 100%; height: 220px; object-fit: cover; }
+.card .content { padding: 16px; display:flex; flex-direction:column; gap: 10px; }
+.price { display:flex; align-items:baseline; gap:8px; }
+.price .current { font-weight:800; }
+.price .old { color: #7b8393; text-decoration: line-through; font-size: 14px; }
+
+.badges { display:flex; gap:8px; flex-wrap:wrap; }
+.badge { font-size: 12px; color:#0b0d10; padding:3px 8px; border-radius:999px; background: linear-gradient(90deg, var(--brand), var(--accent)); font-weight:800; }
+
+.size-row { display:flex; gap:8px; flex-wrap:wrap; }
+.size { border:1px solid #1b222c; background:#0e1318; color:var(--text); padding:6px 10px; border-radius:10px; cursor:pointer; font-size:14px; }
+.size.active { border-color: var(--brand); outline: 2px solid rgba(110,231,255,0.25); }
+
+.qty-row { display:flex; align-items:center; gap:10px; }
+.qty { width:70px; padding:8px 10px; border-radius:10px; background:#0e1318; color:var(--text); border:1px solid #1b222c; }
+
+.btn { cursor:pointer; border:none; border-radius:14px; padding:12px 16px; font-weight:800; letter-spacing:0.25px; }
+.btn.primary { background: linear-gradient(90deg, var(--brand), var(--brand-2)); color:#0b0d10; }
+.btn.ghost { background: transparent; border:1px solid #1b222c; color: var(--text); }
+.btn.danger { background: var(--danger); color: #0b0d10; }
+
+/* Cart */
+.cart { display:grid; grid-template-columns: 1fr; gap:12px; }
+.cart-item { display:grid; grid-template-columns: 90px 1fr auto; gap:14px; background: linear-gradient(180deg, var(--card), #0f1318); border:1px solid #1b222c; border-radius:16px; padding:10px; align-items:center; }
+.cart-item img { width:90px; height:90px; object-fit:cover; border-radius:12px; }
+.cart-item .meta { display:flex; flex-direction:column; gap:4px; }
+.cart-item .meta small { color: var(--muted); }
+.cart-item .controls { display:flex; align-items:center; gap:8px; }
+.cart-item .controls input { width:65px; padding:8px 10px; border-radius:10px; background:#0e1318; color:var(--text); border:1px solid #1b222c; }
+
+.cart-summary { margin-top: 18px; padding: 14px; border:1px solid #1b222c; border-radius:16px; background: linear-gradient(180deg, var(--card), #0f1318); display:flex; justify-content:space-between; align-items:center; }
+.cart-actions { display:flex; justify-content:space-between; align-items:center; gap:12px; margin: 18px 0 36px; flex-wrap:wrap; }
+
+.disclaimer { color: var(--muted); font-size: 13px; }
+
+.footer { padding: 16px 0 48px; color: var(--muted); }

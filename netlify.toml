@@ -1,0 +1,12 @@
+# /netlify.toml
+[build]
+  publish = "."
+  command = ""
+
+[functions]
+  directory = "server/netlify"
+
+[[redirects]]
+  from = "/.netlify/functions/create-checkout-session"
+  to = "/.netlify/functions/create-checkout-session"
+  status = 200
